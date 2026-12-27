@@ -3,8 +3,12 @@
 Định dạng theo [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), đánh số theo [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
+
+## [1.1.0] - 2026-12-27
 ### Added
-- `Cart.sort_by_title()` và `Cart.sort_by_cost()`
+- `Cart.sort_by_title()` và `Cart.sort_by_cost()` (#14)
+- `search_by_category()` tìm DVD theo thể loại (#15)
+- GitHub Actions CI chạy `unittest` tự động cho mọi PR (#16)
 
 ## [1.0.0] - 2026-12-27
 ### Added
