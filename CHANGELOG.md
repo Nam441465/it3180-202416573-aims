@@ -5,6 +5,12 @@
 ## [Unreleased]
 
 ## [1.1.0] - 2026-12-27
+### Fixed
+- `search_by_title()` không phân biệt hoa thường (#18, cherry-pick từ `1.0.1`)
+
+## [1.0.1] - 2026-12-27
+### Fixed
+- `search_by_title()` không phân biệt hoa thường (#18)
 ### Added
 - `Cart.sort_by_title()` và `Cart.sort_by_cost()` (#14)
 - `search_by_category()` tìm DVD theo thể loại (#15)
