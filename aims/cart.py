@@ -34,3 +34,6 @@ class Cart:
             print(f"{i}. {item}")
         print(f"Total cost: {self.total_cost():.2f} $")
         print("***************************************************")
+
+    def total_cost_with_discount(self, percent):
+        return self.total_cost() * percent / 100
