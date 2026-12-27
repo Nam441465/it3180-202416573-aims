@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-27
+### Fixed
+- `search_by_title()` không phân biệt hoa thường (#18)
+
 ## [1.0.0] - 2026-12-27
 ### Added
 - `Cart.print_cart()` hiển thị danh sách DVD, xử lý giỏ hàng trống (#3)
