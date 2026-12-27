@@ -18,5 +18,14 @@ class TestCart(unittest.TestCase):
         self.assertAlmostEqual(cart.total_cost(), 30.0)
 
 
+    def test_sort_cart(self):
+        cart = Cart()
+        cart.add_dvd(DigitalVideoDisc("Star Wars", cost=24.95))
+        cart.add_dvd(DigitalVideoDisc("Aladdin", cost=18.99))
+        cart.add_dvd(DigitalVideoDisc("The Lion King", cost=19.95))
+        self.assertEqual([d.title for d in cart.sort_by_title()], ["Aladdin", "Star Wars", "The Lion King"])
+        self.assertEqual([d.title for d in cart.sort_by_cost()], ["Star Wars", "The Lion King", "Aladdin"])
+
+
 if __name__ == "__main__":
     unittest.main()
